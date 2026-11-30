@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/XoEasonoX/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/XoEasonoX/leetcode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/XoEasonoX/leetcode/tree/master/0739-daily-temperatures) |
+| [0994-rotting-oranges](https://github.com/XoEasonoX/leetcode/tree/master/0994-rotting-oranges) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/XoEasonoX/leetcode/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/XoEasonoX/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2683-neighboring-bitwise-xor](https://github.com/XoEasonoX/leetcode/tree/master/2683-neighboring-bitwise-xor) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/XoEasonoX/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/XoEasonoX/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/XoEasonoX/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0994-rotting-oranges](https://github.com/XoEasonoX/leetcode/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
@@ -326,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/XoEasonoX/leetcode/tree/master/0901-online-stock-span) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/XoEasonoX/leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
