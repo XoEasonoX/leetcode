@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/XoEasonoX/leetcode/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/XoEasonoX/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/XoEasonoX/leetcode/tree/master/0682-baseball-game) |
+| [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/XoEasonoX/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/XoEasonoX/leetcode/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/XoEasonoX/leetcode/tree/master/0739-daily-temperatures) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/XoEasonoX/leetcode/tree/master/0463-island-perimeter) |
 | [0617-merge-two-binary-trees](https://github.com/XoEasonoX/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/XoEasonoX/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/XoEasonoX/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/XoEasonoX/leetcode/tree/master/0994-rotting-oranges) |
 ## Binary Tree
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/XoEasonoX/leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/XoEasonoX/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/XoEasonoX/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/XoEasonoX/leetcode/tree/master/0733-flood-fill) |
 | [0938-range-sum-of-bst](https://github.com/XoEasonoX/leetcode/tree/master/0938-range-sum-of-bst) |
 ## String Matching
@@ -342,10 +345,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/XoEasonoX/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/XoEasonoX/leetcode/tree/master/0463-island-perimeter) |
+| [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/XoEasonoX/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/XoEasonoX/leetcode/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/XoEasonoX/leetcode/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
