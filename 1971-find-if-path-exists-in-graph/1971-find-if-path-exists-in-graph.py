@@ -1,11 +1,11 @@
 class Solution(object):
     def validPath(self, n, edges, source, destination):
-        graph = {i: [] for i in range(n)}
+        gra = {i :[] for i in range(n)}
 
-        for a, b in edges:
-            graph[a].append(b)
-            graph[b].append(a)
-
+        for a,b in edges:
+            gra[a].append(b)
+            gra[b].append(a)
+        
         stack = [source]
         visited = {source}
 
@@ -15,9 +15,9 @@ class Solution(object):
             if node == destination:
                 return True
 
-            for neighbor in graph[node]:
-                if neighbor not in visited:
-                    visited.add(neighbor)
-                    stack.append(neighbor)
-
-        return False
+            for c in gra[node]:
+                if c not in visited:
+                    visited.add(c)
+                    stack.append(c)          
+        
+        return False           
