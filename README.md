@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/XoEasonoX/leetcode/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/XoEasonoX/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/XoEasonoX/leetcode/tree/master/0463-island-perimeter) |
+| [0547-number-of-provinces](https://github.com/XoEasonoX/leetcode/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/XoEasonoX/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/XoEasonoX/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/XoEasonoX/leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/XoEasonoX/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/XoEasonoX/leetcode/tree/master/0463-island-perimeter) |
+| [0547-number-of-provinces](https://github.com/XoEasonoX/leetcode/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/XoEasonoX/leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/XoEasonoX/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/XoEasonoX/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -359,11 +361,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/XoEasonoX/leetcode/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/XoEasonoX/leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/XoEasonoX/leetcode/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/XoEasonoX/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/XoEasonoX/leetcode/tree/master/0547-number-of-provinces) |
 | [0797-all-paths-from-source-to-target](https://github.com/XoEasonoX/leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/XoEasonoX/leetcode/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/XoEasonoX/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
