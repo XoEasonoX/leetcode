@@ -12,6 +12,7 @@ class Solution(object):
         :type node: Node
         :rtype: Node
         """
+        """
         cloned = {}
 
         def dfs(node):
@@ -28,5 +29,23 @@ class Solution(object):
                 clone.neighbors.append(dfs(neighbor))
 
             return clone
-
+       
         return dfs(node)
+        """
+        cloned = {}
+
+        def dfs(node):
+            if node is None:
+                return
+            if node in cloned:
+                return cloned[node]
+
+            clone = Node(node.val)    
+            cloned[node] = clone
+
+            for neighbor in node.neighbors:
+                clone.neighbors.append(dfs(neighbor))
+
+            return clone
+        return dfs(node)
+            
